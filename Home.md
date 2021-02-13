@@ -4,11 +4,13 @@ We used the R package [EpiModel](https://github.com/statnet/EpiModel) to simulat
 
 Here we describe several steps for 
 
-* Simulating networks; 
-* Obtaining transmission matrices; 
-* Converting transmission matrices to phylogenetic trees; and
-* Carrying out phylogenetic and phylodynamic analyses.
+* [**Network Simulations**]
 
+* [**Transmission matrices from network simulations**] 
 
+* [**Conversion of transmission matrices to phylogenetic trees**]
 
-* [** Network Simulations **] to do
+* [**Phylogenetic analyses**]
+
+* [**Phylodynamic analyses**]
+
