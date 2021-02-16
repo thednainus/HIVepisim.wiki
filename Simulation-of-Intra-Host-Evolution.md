@@ -17,3 +17,8 @@ I will initially use the following options:
 
 For input file examples see [here](https://github.com/PangeaHIV/VirusTreeSimulator/tree/master/examples)
 
+# Usage
+```bash
+java -jar out/artifacts/VirusTreeSimulator_jar/VirusTreeSimulator.jar java -demoModel Constant -N0 1 inf.csv sample.csv results
+```
+
