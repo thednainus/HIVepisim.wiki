@@ -2,15 +2,11 @@
 
 We used the R package [EpiModel](https://github.com/statnet/EpiModel) to simulate networks based on MSM (men who have sex with other men) population in San Diego, USA. We used an agent based simulation to keep information on who infected whom. The final goal of our simulations was to obtain transmission matrices that we converted to phylogenetic trees. Phylogenetic trees were then used in phylodynamic analyses to estimate parameter of interest.
 
-Here we describe several steps for 
+By installing this R package, you will find functions to simulate networks for MSM to understand HIV infections.
 
-* [**Network Simulations**]
+I used three different High-Performance Computing (HPC). For scripts used with the Imperial College London clusters can be found in this [directory](https://github.com/thednainus/HIVepisim/tree/master/Analyses/Imperial_College_Cluster); for the [OSG](https://osg-htc.org/) cluster, you can find it [here](https://github.com/thednainus/HIVepisim/tree/master/Analyses/OSG_cluster); and the scripts used with XSEDE cluster can be found [here](https://github.com/thednainus/HIVepisim/tree/master/Analyses/XSEDE_cluster).
+These analyses are very computationally intensive, so we used more than one cluster to split the computational efforts.
 
-* [**Transmission matrices from network simulations**] 
+The directory [Testing Data](https://github.com/thednainus/HIVepisim/tree/master/Analyses/Testing_data) comprises the values used for individuals that were tested for HIV in our simulations.
 
-* [**Conversion of transmission matrices to phylogenetic trees**]
-
-* [**Phylogenetic analyses**]
-
-* [**Phylodynamic analyses**]
-
+The directory [post_diagnosis](https://github.com/thednainus/HIVepisim/tree/master/Analyses/post_diagnosis) contain a R scripts to plot the results of the best runs. That is, the runs with best fit to the HIV real data for San Diego.
